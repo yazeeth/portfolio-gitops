@@ -15,4 +15,4 @@ spec:
               service:
                 name: portfolio
                 port:
-                  numbe
+                  number: 80
