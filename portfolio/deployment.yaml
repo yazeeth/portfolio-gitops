@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: portfolio
-          image: yazeeth/portfolio:v1.0.3
+          image: yazeeth/portfolio:v1.0.4
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
