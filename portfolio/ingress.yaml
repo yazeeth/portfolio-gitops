@@ -3,8 +3,14 @@ kind: Ingress
 metadata:
   name: portfolio
   namespace: portfolio
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-prod
 spec:
   ingressClassName: traefik
+  tls:
+    - hosts:
+        - yazeeth.org.lk
+      secretName: yazeeth-org-lk-tls
   rules:
     - host: yazeeth.org.lk
       http:
