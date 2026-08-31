@@ -9,7 +9,7 @@ spec:
   ingressClassName: traefik
   tls:
     - hosts:
-        - yazeeth.org.lk
+        - www.yazeeth.com
       secretName: yazeeth-org-lk-tls
   rules:
     - host: yazeeth.org.lk
