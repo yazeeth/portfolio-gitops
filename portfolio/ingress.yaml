@@ -12,7 +12,7 @@ spec:
         - www.yazeeth.com
       secretName: yazeeth-org-lk-tls
   rules:
-    - host: yazeeth.org.lk
+    - host: www.yazeeth.com
       http:
         paths:
           - path: /
